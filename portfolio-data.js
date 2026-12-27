@@ -7,8 +7,8 @@ window.PORTFOLIO = {
     year: "YL 1",
     university: "Mapúa University Makati",
     email: "vgbernales@mymail.mapua.edu.ph",
-    submitted: "Not yet provided",
-    photo: "ID picture" // e.g. "professional-photo.jpg"
+    submitted: "-",
+    photo: "ID picture.jpg" // e.g. "professional-photo.jpg"
   },
   artifacts: [
     {
