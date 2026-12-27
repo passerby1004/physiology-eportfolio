@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vanderlianne Bernales's Human Physiology e-portfolio — Year Level 1, Mapúa University Makati.">
+<meta name="theme-color" content="#174b38">
+<title>Vanderlianne Bernales · Human Physiology e-Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="portfolio-data.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Portfolio home"><span class="brand-mark">VB<span>.</span></span><span class="brand-text">MY PHYSIOLOGY<br>SCRAPBOOK</span></a>
+  <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="siteNav">Menu <span class="menu-lines" aria-hidden="true"></span></button>
+  <nav id="siteNav" aria-label="Main navigation">
+    <a href="#about">About me</a>
+    <a href="#artifacts">Artifacts</a>
+    <a href="#outcomes">Outcomes</a>
+    <a href="#reflection">Reflection</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" id="home">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> MAPÚA UNIVERSITY MAKATI · YL 1</p>
+        <h1>HUMAN<br> <span>PHYSIOLOGY</span><span class="period">.</span></h1>
+        <p class="handwriting hero-note">A scrapbook of discovery &amp; growth</p>
+        <p class="hero-description">Learning to understand the body's mechanisms through creative experiences, collaboration, and clinical reasoning.</p>
+        <a href="#artifacts" class="primary-btn">Explore my learning artifacts <span class="button-dot" aria-hidden="true">+</span></a>
+        <div class="hero-byline"><div class="byline-rule"></div><span>Vanderlianne Bernales<br><small>Doctor of Medicine · Year Level 1</small></span></div>
+      </div>
+      <div class="hero-collage" aria-label="Photographs of my Physiology learning experiences">
+        <div class="paper-grid"></div>
+        <span class="round-stamp"><span>LEARNING<br>BY DOING</span><b>✳</b></span>
+        <button class="hero-photo hero-photo-one" type="button" data-media="team-photo-1" aria-label="View group photograph"><span class="tape"></span><img src="team-photo-1.jpg" alt="My Physiology lab group together in the classroom"><span>Making connections.</span></button>
+        <button class="hero-photo hero-photo-two" type="button" data-media="cell-organelles" aria-label="View cell organelles illustration"><span class="tape"></span><img src="cell-organelles.jpg" alt="Our handwritten drawing of cellular organelles on a whiteboard"><span>Little details, big ideas.</span></button>
+        <button class="hero-photo hero-photo-three" type="button" data-media="radiograph" aria-label="View my chest radiograph presentation"><img src="radiograph.jpg" alt="My chest radiograph presentation in class"><span class="tape"></span><span>Applying what we learn.</span></button>
+        <div class="hero-scribble handwriting" aria-hidden="true">understand,<br>not just memorize.</div>
+      </div>
+    </div>
+    <div class="hero-bottom"><span>HUMAN PHYSIOLOGY E-PORTFOLIO</span><span>AWARDS AND/OR CREATIVE OUTPUTS</span></div>
+  </section>
+  <div class="marquee" aria-label="Themes: homeostasis, feedback, cellular physiology, respiratory physiology"><div class="marquee-track" aria-hidden="true"><span>HOMEOSTASIS <b>✳</b> FEEDBACK <b>✳</b> CELLULAR PHYSIOLOGY <b>✳</b> RESPIRATORY PHYSIOLOGY <b>✳</b> </span><span>HOMEOSTASIS <b>✳</b> FEEDBACK <b>✳</b> CELLULAR PHYSIOLOGY <b>✳</b> RESPIRATORY PHYSIOLOGY <b>✳</b> </span></div></div>
+  <section class="about section" id="about">
+    <div class="section-grid">
+      <div class="about-picture reveal">
+        <div class="portrait-card"><div class="tape"></div><div class="portrait" id="portrait"><span class="initials">VB.</span><span>Professional 2 × 2 photo<br>to be added</span></div><div class="handwriting">Vanderlianne B.</div></div>
+        <div class="handwriting photo-note">future physician in progress!</div>
+      </div>
+      <div class="about-info reveal">
+        <p class="eyebrow">STUDENT DETAILS</p>
+        <h2>Hi, I'm<br><span class="green">Vanderlianne.</span></h2>
+        <p class="lead">I'm a first-year medical student at Mapúa University Makati. This portfolio documents my learning experiences in Human Physiology and the creative outputs that helped me understand the subject more meaningfully.</p>
+        <dl class="student-details" id="studentDetails"></dl>
+      </div>
+    </div>
+  </section>
+  <section id="artifacts" class="artifacts section">
+    <div class="artifacts-heading reveal">
+      <div><p class="eyebrow">AWARDS AND/OR CREATIVE OUTPUTS</p><h2>Learning <em>in action.</em></h2></div>
+      <p>Our creative laboratory activities helped turn physiological concepts into something I could visualize, explain, and apply.</p>
+    </div>
+    <div class="artifact-contents" id="artifactContents"></div>
+  </section>
+  <section id="outcomes" class="outcomes section">
+    <div class="outcomes-top reveal"><p class="eyebrow">LEARNING OUTCOMES &amp; VALUES</p><h2>More than<br> <em>the science.</em></h2><p class="lead">Collectively, these artifacts reflect the CHED MD Program Outcomes and the Mapúa School of Medicine's DISCOVER principles prescribed for creative outputs in Human Physiology.</p></div>
+    <div class="outcome-layout">
+      <div class="outcome-column reveal"><div class="outcome-tab">CHED MD Program Outcomes</div><div id="chedOutcomes"></div></div>
+      <div class="outcome-column discover reveal"><div class="outcome-tab">DISCOVER Principles</div><div id="discoverOutcomes"></div></div>
+    </div>
+  </section>
+  <section id="reflection" class="reflection section">
+    <div class="reflection-inner">
+      <div class="reflection-aside reveal"><p class="eyebrow">PERSONAL REFLECTION</p><h2>What I<br>take <em>with me.</em></h2><div class="reflection-photos"><button class="mini-photo" data-media="team-planning" aria-label="View group planning photograph"><img src="team-planning.jpg" alt="Our lab group collaborating"><span>Learning together.</span></button><button class="mini-photo second" data-media="case-presentation-1" aria-label="View respiratory case presentation"><img src="case-presentation-1.jpg" alt="Presenting a case in class"><span>Putting knowledge into practice.</span></button></div><p class="handwriting reflection-note">Keep learning. Keep growing.</p></div>
+      <article class="journal reveal"><div class="journal-holes" aria-hidden="true"></div><div class="journal-content"><p class="handwriting journal-title">Dear future me,</p><div id="reflectionText"></div><p class="handwriting signature">Vanderlianne Bernales</p></div></article>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div><span class="footer-brand">PHYSIOLOGY<span>.</span></span><p>Vanderlianne Bernales · Human Physiology e-Portfolio<br>Mapúa University Makati · YL 1</p></div><div class="footer-right"><a href="#home" class="footer-link">Back to top ↑</a></div></footer>
+<dialog class="lightbox" id="lightbox" aria-label="Artifact photograph viewer">
+  <div class="lightbox-top"><span id="lightboxCount"></span><button id="closeLightbox" class="lightbox-close" type="button" aria-label="Close image">×</button></div>
+  <div class="lightbox-stage"><button id="prevImage" type="button" class="gallery-nav" aria-label="Previous image">‹</button><img id="lightboxImage" alt=""><button id="nextImage" type="button" class="gallery-nav" aria-label="Next image">›</button></div>
+  <p id="lightboxCaption"></p>
+</dialog>
+<noscript><p class="noscript">Please enable JavaScript to display the artifact collection and reflection.</p></noscript>
+</body>
+</html>
